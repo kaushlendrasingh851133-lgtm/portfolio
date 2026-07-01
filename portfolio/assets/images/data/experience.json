@@ -1,0 +1,148 @@
+{
+  "experience": [],
+
+  "internships": [],
+
+  "educationTimeline": [
+    {
+      "id": 1,
+      "type": "education",
+      "title": "Bachelor of Technology",
+      "subtitle": "Computer Science Engineering",
+      "organization": "Amritsar Group of Colleges",
+      "university": "IKG Punjab Technical University",
+      "duration": "2023 - 2027",
+      "location": "Punjab, India",
+      "cgpa": "6.0",
+      "status": "Pursuing",
+      "description": "Pursuing B.Tech in Computer Science Engineering with focus on Java Full Stack Development, Software Engineering and modern web technologies.",
+      "subjects": [
+        "Data Structures & Algorithms",
+        "Object Oriented Programming",
+        "Database Management Systems",
+        "Operating Systems",
+        "Software Engineering",
+        "Computer Networks"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "education",
+      "title": "Intermediate (12th)",
+      "subtitle": "Science",
+      "organization": "M J J College Banwaripur",
+      "board": "Bihar School Examination Board",
+      "duration": "2021 - 2023",
+      "location": "Begusarai, Bihar",
+      "percentage": "64.4%",
+      "status": "Completed",
+      "description": "Completed Higher Secondary education with Science stream."
+    }
+  ],
+
+  "careerJourney": [
+    {
+      "year": "2023",
+      "title": "Started B.Tech CSE",
+      "description": "Started Computer Science Engineering and learned programming fundamentals."
+    },
+    {
+      "year": "2024",
+      "title": "Backend Development",
+      "description": "Started working with Java, Spring Boot and MySQL."
+    },
+    {
+      "year": "2025",
+      "title": "Full Stack Development",
+      "description": "Developed full stack applications using Spring Boot, React.js and Node.js."
+    },
+    {
+      "year": "2026",
+      "title": "Professional Portfolio",
+      "description": "Building advanced portfolio and preparing for Software Engineering roles."
+    }
+  ],
+
+  "responsibilities": [
+    "Design scalable applications",
+    "Develop REST APIs",
+    "Build responsive frontend interfaces",
+    "Database design and optimization",
+    "Implement authentication systems",
+    "Follow MVC Architecture",
+    "Version control using Git and GitHub",
+    "Debug and optimize applications"
+  ],
+
+  "professionalStrengths": [
+    {
+      "title": "Java Development",
+      "description": "Strong understanding of Java programming and Object-Oriented Programming."
+    },
+    {
+      "title": "Backend Development",
+      "description": "Experience developing backend systems using Spring Boot and Node.js."
+    },
+    {
+      "title": "Frontend Development",
+      "description": "Responsive web applications using HTML5, CSS3, JavaScript and React.js."
+    },
+    {
+      "title": "Database Management",
+      "description": "Experience with MySQL, PostgreSQL and SQL query writing."
+    }
+  ],
+
+  "careerGoals": {
+    "shortTerm": [
+      "Secure Software Engineer role",
+      "Become Java Backend Developer",
+      "Improve System Design skills"
+    ],
+    "longTerm": [
+      "Become Senior Software Engineer",
+      "Work on scalable enterprise applications",
+      "Contribute to open source projects",
+      "Become Solution Architect"
+    ]
+  },
+
+  "availability": {
+    "internship": true,
+    "fullTime": true,
+    "remote": true,
+    "hybrid": true,
+    "onsite": true
+  },
+
+  "workPreferences": {
+    "preferredRoles": [
+      "Software Engineer",
+      "Java Developer",
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "preferredLocation": "India",
+    "relocation": true
+  },
+
+  "timelineStatistics": {
+    "educationYears": 4,
+    "professionalProjects": 4,
+    "internships": 0,
+    "experienceYears": 0
+  },
+
+  "chatbotAnswers": {
+    "experience": [
+      "I am currently a final-year B.Tech Computer Science Engineering student focusing on Java Full Stack Development.",
+      "Although I don't have formal industry experience yet, I have developed multiple real-world full stack projects using Java, Spring Boot, React.js and MySQL.",
+      "My practical experience comes from building complete software applications and continuously improving my backend and frontend development skills."
+    ],
+
+    "career": [
+      "My goal is to build scalable enterprise software as a Software Engineer.",
+      "I am preparing for Java Developer, Backend Developer and Full Stack Developer roles."
+    ]
+  }
+}

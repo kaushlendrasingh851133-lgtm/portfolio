@@ -1,0 +1,394 @@
+{
+  "version": "2.0",
+
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "how are you",
+        "hello there",
+        "hey buddy",
+        "hii"
+      ],
+      "responseGroup": "greetings"
+    },
+
+    {
+      "tag": "about",
+      "patterns": [
+        "who are you",
+        "tell me about yourself",
+        "introduce yourself",
+        "your introduction",
+        "about yourself",
+        "who is kaushlendra",
+        "about kaushlendra"
+      ],
+      "responseGroup": "about"
+    },
+
+    {
+      "tag": "education",
+      "patterns": [
+        "education",
+        "qualification",
+        "college",
+        "degree",
+        "cgpa",
+        "where do you study",
+        "university",
+        "academic background",
+        "school",
+        "btech"
+      ],
+      "responseGroup": "education"
+    },
+
+    {
+      "tag": "skills",
+      "patterns": [
+        "skills",
+        "technical skills",
+        "technologies",
+        "tech stack",
+        "programming languages",
+        "what technologies do you know",
+        "frontend",
+        "backend",
+        "database",
+        "developer tools",
+        "software engineering"
+      ],
+      "responseGroup": "skills"
+    },
+
+    {
+      "tag": "projects",
+      "patterns": [
+        "projects",
+        "show projects",
+        "portfolio projects",
+        "applications",
+        "software projects",
+        "best project",
+        "major project"
+      ],
+      "responseGroup": "projects"
+    },
+
+    {
+      "tag": "library",
+      "patterns": [
+        "library management",
+        "library project",
+        "library management system",
+        "spring boot project",
+        "best project"
+      ],
+      "responseGroup": "libraryManagement"
+    },
+
+    {
+      "tag": "student",
+      "patterns": [
+        "student management",
+        "student management system",
+        "node project",
+        "student portal"
+      ],
+      "responseGroup": "studentManagement"
+    },
+
+    {
+      "tag": "weather",
+      "patterns": [
+        "weather",
+        "weather application",
+        "weather app",
+        "api project"
+      ],
+      "responseGroup": "weatherApp"
+    },
+
+    {
+      "tag": "todo",
+      "patterns": [
+        "todo",
+        "to do",
+        "task app",
+        "task manager"
+      ],
+      "responseGroup": "todo"
+    },
+
+    {
+      "tag": "experience",
+      "patterns": [
+        "experience",
+        "internship",
+        "work experience",
+        "professional experience",
+        "career"
+      ],
+      "responseGroup": "experience"
+    },
+
+    {
+      "tag": "certifications",
+      "patterns": [
+        "certification",
+        "certificate",
+        "course",
+        "udemy",
+        "courses"
+      ],
+      "responseGroup": "certifications"
+    },
+
+    {
+      "tag": "strengths",
+      "patterns": [
+        "strength",
+        "strengths",
+        "advantages",
+        "best quality",
+        "strong points"
+      ],
+      "responseGroup": "strengths"
+    },
+
+    {
+      "tag": "weakness",
+      "patterns": [
+        "weakness",
+        "weaknesses",
+        "improvement",
+        "limitations"
+      ],
+      "responseGroup": "weaknesses"
+    },
+
+    {
+      "tag": "whyHire",
+      "patterns": [
+        "why hire",
+        "why should we hire you",
+        "hire you",
+        "why company hire you",
+        "why are you best",
+        "why should recruiter hire you"
+      ],
+      "responseGroup": "whyHire"
+    },
+
+    {
+      "tag": "careerGoal",
+      "patterns": [
+        "career goal",
+        "future goal",
+        "future plans",
+        "career objective",
+        "goal",
+        "ambition"
+      ],
+      "responseGroup": "careerGoals"
+    },
+
+    {
+      "tag": "java",
+      "patterns": [
+        "java",
+        "java developer",
+        "java skills",
+        "java programming",
+        "java experience"
+      ],
+      "responseGroup": "java"
+    },
+
+    {
+      "tag": "spring",
+      "patterns": [
+        "spring",
+        "spring boot",
+        "rest api",
+        "backend"
+      ],
+      "responseGroup": "springBoot"
+    },
+
+    {
+      "tag": "react",
+      "patterns": [
+        "react",
+        "reactjs",
+        "frontend",
+        "ui"
+      ],
+      "responseGroup": "react"
+    },
+
+    {
+      "tag": "database",
+      "patterns": [
+        "database",
+        "mysql",
+        "postgresql",
+        "sql",
+        "dbms"
+      ],
+      "responseGroup": "database"
+    },
+
+    {
+      "tag": "oop",
+      "patterns": [
+        "oop",
+        "oops",
+        "object oriented programming"
+      ],
+      "responseGroup": "oop"
+    },
+
+    {
+      "tag": "dsa",
+      "patterns": [
+        "dsa",
+        "data structures",
+        "algorithms",
+        "problem solving"
+      ],
+      "responseGroup": "dsa"
+    },
+
+    {
+      "tag": "resume",
+      "patterns": [
+        "resume",
+        "cv",
+        "download resume",
+        "download cv"
+      ],
+      "action": "downloadResume"
+    },
+
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact",
+        "email",
+        "phone",
+        "reach",
+        "call",
+        "mail"
+      ],
+      "responseGroup": "contact"
+    },
+
+    {
+      "tag": "github",
+      "patterns": [
+        "github",
+        "github profile",
+        "github account"
+      ],
+      "action": "openGithub"
+    },
+
+    {
+      "tag": "linkedin",
+      "patterns": [
+        "linkedin",
+        "linkedin profile"
+      ],
+      "action": "openLinkedIn"
+    },
+
+    {
+      "tag": "availability",
+      "patterns": [
+        "available",
+        "job",
+        "internship",
+        "full time",
+        "remote",
+        "hybrid"
+      ],
+      "responseGroup": "availability"
+    },
+
+    {
+      "tag": "navigateProjects",
+      "patterns": [
+        "show projects",
+        "open projects",
+        "go to projects"
+      ],
+      "action": "scrollProjects"
+    },
+
+    {
+      "tag": "navigateSkills",
+      "patterns": [
+        "show skills",
+        "skills section"
+      ],
+      "action": "scrollSkills"
+    },
+
+    {
+      "tag": "navigateEducation",
+      "patterns": [
+        "show education",
+        "education section"
+      ],
+      "action": "scrollEducation"
+    },
+
+    {
+      "tag": "navigateContact",
+      "patterns": [
+        "contact section",
+        "show contact"
+      ],
+      "action": "scrollContact"
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "thank you",
+        "thanks"
+      ],
+      "responses": [
+        "You're welcome! Thank you for visiting Kaushlendra's portfolio.",
+        "Thanks for your time. Feel free to explore the projects and contact section.",
+        "Have a great day! If you have more questions about Kaushlendra's portfolio, I'm here to help."
+      ]
+    },
+
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responseGroup": "fallback"
+    }
+  ],
+
+  "settings": {
+    "minimumConfidence": 0.35,
+    "useSemanticSearch": true,
+    "useConversationMemory": true,
+    "avoidRepeatedResponses": true,
+    "maximumHistory": 15
+  }
+}

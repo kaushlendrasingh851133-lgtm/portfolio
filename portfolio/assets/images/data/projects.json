@@ -1,0 +1,275 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Library Management System",
+      "slug": "library-management-system",
+      "category": "Full Stack",
+      "featured": true,
+      "status": "Completed",
+
+      "duration": "2025",
+
+      "description": "A complete full-stack Library Management System developed using Java, Spring Boot, React.js and MySQL for efficient library operations.",
+
+      "shortDescription": "Spring Boot + React.js Library Management Application",
+
+      "problemStatement": "Managing books, students and issue records manually is time-consuming and error-prone. This project digitizes library operations with authentication and database management.",
+
+      "solution": "Developed a secure full-stack application following MVC architecture with CRUD operations, authentication, authorization and MySQL integration.",
+
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "React.js",
+        "MySQL",
+        "REST API",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+
+      "features": [
+        "Book Management",
+        "Student Management",
+        "Issue & Return Books",
+        "Authentication",
+        "Authorization",
+        "CRUD Operations",
+        "Responsive UI",
+        "REST APIs",
+        "MVC Architecture",
+        "Database Integration"
+      ],
+
+      "responsibilities": [
+        "Designed database",
+        "Built backend APIs",
+        "Developed React frontend",
+        "Integrated MySQL",
+        "Implemented authentication",
+        "Optimized CRUD operations"
+      ],
+
+      "learning": [
+        "Spring Boot",
+        "MVC",
+        "REST API",
+        "Database Design",
+        "Authentication",
+        "Backend Development"
+      ],
+
+      "github": "",
+
+      "liveDemo": "",
+
+      "image": "assets/images/library-management.png",
+
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "Full Stack",
+        "MySQL",
+        "MVC",
+        "Authentication"
+      ],
+
+      "interviewAnswer": "The Library Management System is my strongest full-stack project. It follows MVC architecture and includes authentication, authorization, CRUD operations and MySQL integration. It helped me gain practical experience in Spring Boot, REST APIs and full-stack application development."
+    },
+
+    {
+      "id": 2,
+
+      "title": "Student Management System",
+
+      "slug": "student-management-system",
+
+      "category": "Full Stack",
+
+      "featured": true,
+
+      "status": "Completed",
+
+      "duration": "2025",
+
+      "description": "Role-based Student Management Portal using Node.js and MySQL.",
+
+      "shortDescription": "Node.js Student Record Management System",
+
+      "problemStatement": "Educational institutions require secure and organized management of student records.",
+
+      "solution": "Developed a role-based system with secure authentication, relational database design and responsive frontend.",
+
+      "technologies": [
+        "Node.js",
+        "JavaScript",
+        "MySQL",
+        "HTML",
+        "CSS"
+      ],
+
+      "features": [
+        "Role Based Login",
+        "Student Records",
+        "Authentication",
+        "Responsive UI",
+        "Database Design",
+        "CRUD"
+      ],
+
+      "responsibilities": [
+        "Frontend Development",
+        "Backend Development",
+        "Authentication",
+        "Database Design"
+      ],
+
+      "learning": [
+        "Node.js",
+        "Authentication",
+        "Relational Database",
+        "Backend Development"
+      ],
+
+      "github": "",
+
+      "liveDemo": "",
+
+      "image": "assets/images/student-management.png",
+
+      "tags": [
+        "Node.js",
+        "Backend",
+        "Authentication",
+        "CRUD",
+        "MySQL"
+      ],
+
+      "interviewAnswer": "This project demonstrates my understanding of backend development, authentication, relational databases and secure record management."
+    },
+
+    {
+      "id": 3,
+
+      "title": "Weather Application",
+
+      "slug": "weather-app",
+
+      "category": "Frontend",
+
+      "featured": false,
+
+      "status": "Completed",
+
+      "duration": "2025",
+
+      "description": "Weather forecasting application using REST APIs and JavaScript.",
+
+      "technologies": [
+        "JavaScript",
+        "REST API",
+        "HTML",
+        "CSS",
+        "JSON"
+      ],
+
+      "features": [
+        "Live Weather",
+        "API Integration",
+        "Responsive UI",
+        "JSON Parsing",
+        "Dynamic Updates"
+      ],
+
+      "github": "",
+
+      "liveDemo": "",
+
+      "image": "assets/images/weather-app.png",
+
+      "tags": [
+        "API",
+        "JavaScript",
+        "Frontend",
+        "Weather"
+      ],
+
+      "interviewAnswer": "This project strengthened my understanding of REST API integration, JSON handling and asynchronous JavaScript."
+    },
+
+    {
+      "id": 4,
+
+      "title": "To Do List Application",
+
+      "slug": "todo-list",
+
+      "category": "Frontend",
+
+      "featured": false,
+
+      "status": "Completed",
+
+      "duration": "2025",
+
+      "description": "Simple task management application for organizing daily activities.",
+
+      "technologies": [
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+
+      "features": [
+        "Add Tasks",
+        "Update Tasks",
+        "Delete Tasks",
+        "Responsive Design"
+      ],
+
+      "github": "",
+
+      "liveDemo": "",
+
+      "image": "assets/images/todo-app.png",
+
+      "tags": [
+        "JavaScript",
+        "Frontend",
+        "CRUD"
+      ],
+
+      "interviewAnswer": "The To-Do List application improved my understanding of JavaScript DOM manipulation and responsive UI development."
+    }
+  ],
+
+  "statistics": {
+    "totalProjects": 4,
+    "featuredProjects": 2,
+    "frontendProjects": 2,
+    "backendProjects": 2,
+    "fullStackProjects": 2,
+    "apisUsed": 2,
+    "databasesUsed": 2
+  },
+
+  "categories": [
+    "Full Stack",
+    "Frontend",
+    "Backend"
+  ],
+
+  "filters": [
+    "All",
+    "Full Stack",
+    "Frontend",
+    "Backend",
+    "Java",
+    "Spring Boot",
+    "React",
+    "Node.js",
+    "JavaScript"
+  ]
+}

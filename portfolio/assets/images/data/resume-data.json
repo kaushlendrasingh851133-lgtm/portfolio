@@ -1,0 +1,272 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-06-30",
+
+  "personal": {
+    "firstName": "Kaushlendra",
+    "lastName": "Kumar",
+    "fullName": "Kaushlendra Kumar",
+    "title": "Java Full Stack Developer",
+    "headline": "Java Full Stack Developer | Spring Boot | React.js | SQL | Backend Developer",
+    "location": {
+      "city": "Begusarai",
+      "state": "Bihar",
+      "country": "India"
+    },
+    "email": "kaushlendrasingh851133@gmail.com",
+    "phone": "+91-9709313036",
+    "photo": "assets/profile.png",
+    "resume": "assets/resume.pdf",
+    "availability": "Available for Internship and Full Time",
+    "workPreference": [
+      "Remote",
+      "Hybrid",
+      "Onsite"
+    ]
+  },
+
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/kaushlendra-singh-",
+    "github": "",
+    "portfolio": "",
+    "leetcode": "",
+    "hackerrank": ""
+  },
+
+  "summary": {
+    "short": "Final Year Computer Science Engineering student specializing in Java Full Stack Development.",
+
+    "medium": "Passionate Java Full Stack Developer with hands-on experience in Spring Boot, React.js, SQL, REST APIs and Database Management. Interested in building scalable enterprise software.",
+
+    "long": "Final-year B.Tech Computer Science Engineering student at I.K. Gujral Punjab Technical University with hands-on experience in Java Full Stack Development. Strong knowledge of Java, Spring Boot, React.js, SQL, MySQL and PostgreSQL. Experienced in developing real-world software including Library Management System and Student Management System while following Software Engineering principles, MVC architecture and REST API development."
+  },
+
+  "careerObjective": {
+    "title": "Career Objective",
+    "description": "Seeking Software Engineer, Java Developer, Backend Developer or Full Stack Developer opportunities where I can contribute my technical expertise while continuously learning modern technologies and building scalable software."
+  },
+
+  "education": [
+
+    {
+      "id": 1,
+      "degree": "Bachelor of Technology",
+      "branch": "Computer Science Engineering",
+      "college": "Amritsar Group of Colleges",
+      "university": "IKG Punjab Technical University",
+      "duration": "2023 - 2027",
+      "cgpa": "6.0",
+      "location": "Punjab, India"
+    },
+
+    {
+      "id": 2,
+      "degree": "Intermediate (12th)",
+      "board": "Bihar School Examination Board",
+      "college": "M J J College Banwaripur",
+      "percentage": "64.4%",
+      "duration": "2021 - 2023",
+      "location": "Begusarai, Bihar"
+    }
+
+  ],
+
+  "technicalSkills": {
+
+    "languages": [
+      "Java",
+      "C",
+      "C++",
+      "JavaScript",
+      "SQL"
+    ],
+
+    "frontend": [
+      "HTML5",
+      "CSS3",
+      "React.js"
+    ],
+
+    "backend": [
+      "Spring Boot",
+      "Node.js"
+    ],
+
+    "database": [
+      "MySQL",
+      "PostgreSQL"
+    ],
+
+    "developerTools": [
+      "VS Code",
+      "Git",
+      "GitHub",
+      "Postman"
+    ],
+
+    "concepts": [
+      "Object Oriented Programming",
+      "Data Structures",
+      "Algorithms",
+      "Database Management Systems",
+      "Operating Systems",
+      "Software Engineering",
+      "SDLC",
+      "MVC Architecture",
+      "REST APIs",
+      "JSON",
+      "CRUD Operations",
+      "Authentication",
+      "Client Server Architecture"
+    ]
+
+  },
+
+  "softSkills": [
+
+    "Problem Solving",
+
+    "Communication",
+
+    "Teamwork",
+
+    "Time Management",
+
+    "Adaptability",
+
+    "Analytical Thinking",
+
+    "Debugging",
+
+    "Quick Learning"
+
+  ],
+
+  "strengths": [
+
+    "Strong Java Fundamentals",
+
+    "Backend Development",
+
+    "Full Stack Development",
+
+    "REST API Development",
+
+    "Database Design",
+
+    "Clean Code",
+
+    "Logical Thinking",
+
+    "Problem Solving",
+
+    "Fast Learner"
+
+  ],
+
+  "careerRoles": [
+
+    "Java Developer",
+
+    "Software Engineer",
+
+    "Backend Developer",
+
+    "Full Stack Developer"
+
+  ],
+
+  "statistics": {
+
+    "projects": 4,
+
+    "languages": 5,
+
+    "frameworks": 3,
+
+    "databases": 2,
+
+    "developerTools": 4,
+
+    "certifications": 1
+
+  },
+
+  "sections": {
+
+    "hero": true,
+
+    "about": true,
+
+    "education": true,
+
+    "skills": true,
+
+    "projects": true,
+
+    "experience": true,
+
+    "certifications": true,
+
+    "achievements": true,
+
+    "resume": true,
+
+    "contact": true
+
+  },
+
+  "contact": {
+
+    "email": "kaushlendrasingh851133@gmail.com",
+
+    "phone": "+91-9709313036",
+
+    "city": "Begusarai",
+
+    "state": "Bihar",
+
+    "country": "India"
+
+  },
+
+  "commands": {
+
+    "resume": "#resume",
+
+    "skills": "#skills",
+
+    "projects": "#projects",
+
+    "education": "#education",
+
+    "experience": "#experience",
+
+    "certifications": "#certifications",
+
+    "contact": "#contact",
+
+    "about": "#about",
+
+    "hire": "#why-hire"
+
+  },
+
+  "portfolio": {
+
+    "theme": "Professional Glassmorphism",
+
+    "primaryColor": "#2563EB",
+
+    "secondaryColor": "#7C3AED",
+
+    "animations": true,
+
+    "particles": true,
+
+    "chatbot": true,
+
+    "darkMode": true
+
+  }
+}

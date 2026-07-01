@@ -1,0 +1,222 @@
+{
+  "skills": {
+    "programmingLanguages": [
+      {
+        "name": "Java",
+        "level": 90,
+        "experience": "Advanced",
+        "category": "Programming",
+        "icon": "fab fa-java",
+        "description": "Object-Oriented Programming, Collections, Exception Handling, JDBC, Multithreading"
+      },
+      {
+        "name": "C",
+        "level": 75,
+        "experience": "Intermediate",
+        "category": "Programming",
+        "icon": "fas fa-code"
+      },
+      {
+        "name": "C++",
+        "level": 80,
+        "experience": "Intermediate",
+        "category": "Programming",
+        "icon": "fas fa-laptop-code"
+      },
+      {
+        "name": "JavaScript",
+        "level": 88,
+        "experience": "Advanced",
+        "category": "Programming",
+        "icon": "fab fa-js-square"
+      },
+      {
+        "name": "SQL",
+        "level": 85,
+        "experience": "Advanced",
+        "category": "Database",
+        "icon": "fas fa-database"
+      }
+    ],
+
+    "frontend": [
+      {
+        "name": "HTML5",
+        "level": 95,
+        "icon": "fab fa-html5"
+      },
+      {
+        "name": "CSS3",
+        "level": 92,
+        "icon": "fab fa-css3-alt"
+      },
+      {
+        "name": "React.js",
+        "level": 85,
+        "icon": "fab fa-react"
+      }
+    ],
+
+    "backend": [
+      {
+        "name": "Spring Boot",
+        "level": 85,
+        "icon": "fas fa-leaf"
+      },
+      {
+        "name": "Node.js",
+        "level": 82,
+        "icon": "fab fa-node-js"
+      }
+    ],
+
+    "database": [
+      {
+        "name": "MySQL",
+        "level": 90,
+        "icon": "fas fa-database"
+      },
+      {
+        "name": "PostgreSQL",
+        "level": 80,
+        "icon": "fas fa-server"
+      }
+    ],
+
+    "developerTools": [
+      {
+        "name": "Git",
+        "level": 85,
+        "icon": "fab fa-git-alt"
+      },
+      {
+        "name": "GitHub",
+        "level": 90,
+        "icon": "fab fa-github"
+      },
+      {
+        "name": "VS Code",
+        "level": 95,
+        "icon": "fas fa-code"
+      },
+      {
+        "name": "Postman",
+        "level": 80,
+        "icon": "fas fa-paper-plane"
+      }
+    ],
+
+    "computerScience": [
+      {
+        "name": "Data Structures",
+        "level": 85
+      },
+      {
+        "name": "Algorithms",
+        "level": 84
+      },
+      {
+        "name": "Object-Oriented Programming",
+        "level": 92
+      },
+      {
+        "name": "Database Management System",
+        "level": 88
+      },
+      {
+        "name": "Operating System",
+        "level": 80
+      },
+      {
+        "name": "Software Engineering",
+        "level": 84
+      }
+    ],
+
+    "softwareEngineering": [
+      {
+        "name": "SDLC",
+        "level": 85
+      },
+      {
+        "name": "MVC Architecture",
+        "level": 88
+      },
+      {
+        "name": "REST API Development",
+        "level": 90
+      },
+      {
+        "name": "JSON",
+        "level": 90
+      },
+      {
+        "name": "Authentication",
+        "level": 82
+      },
+      {
+        "name": "CRUD Operations",
+        "level": 95
+      }
+    ],
+
+    "softSkills": [
+      "Problem Solving",
+      "Communication",
+      "Leadership",
+      "Teamwork",
+      "Time Management",
+      "Adaptability",
+      "Analytical Thinking",
+      "Debugging",
+      "Critical Thinking",
+      "Quick Learning"
+    ]
+  },
+
+  "statistics": {
+    "totalSkills": 30,
+    "languages": 5,
+    "frameworks": 3,
+    "databases": 2,
+    "developerTools": 4,
+    "softSkills": 10
+  },
+
+  "strengths": [
+    {
+      "title": "Backend Development",
+      "description": "Building scalable backend systems using Java, Spring Boot and REST APIs."
+    },
+    {
+      "title": "Full Stack Development",
+      "description": "Developing responsive web applications using React.js, Spring Boot and MySQL."
+    },
+    {
+      "title": "Problem Solving",
+      "description": "Strong analytical thinking with solid understanding of DSA and OOP."
+    },
+    {
+      "title": "Database Design",
+      "description": "Experience designing relational databases using MySQL and PostgreSQL."
+    }
+  ],
+
+  "learning": [
+    "Microservices",
+    "Docker",
+    "AWS",
+    "Spring Security",
+    "Redis",
+    "CI/CD",
+    "Kubernetes"
+  ],
+
+  "interests": [
+    "Java Backend Development",
+    "Full Stack Development",
+    "Cloud Computing",
+    "Software Engineering",
+    "System Design"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "certifications": [
+    {
+      "id": 1,
+      "title": "Full Stack Web Development",
+      "issuer": "Udemy",
+      "issueDate": "2025",
+      "expiryDate": null,
+      "credentialId": "",
+      "verificationLink": "",
+      "certificateImage": "assets/images/certificates/udemy-fullstack.png",
+      "badge": "assets/icons/udemy.png",
+      "status": "Completed",
+      "featured": true,
+      "description": "Comprehensive Full Stack Web Development course covering frontend, backend and database technologies.",
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "REST API",
+        "MySQL",
+        "Web Development"
+      ],
+      "level": "Professional",
+      "category": "Web Development"
+    }
+  ],
+
+  "achievements": [
+    {
+      "id": 1,
+      "title": "Built Multiple Full Stack Projects",
+      "description": "Successfully developed Library Management System and Student Management System using modern full stack technologies.",
+      "icon": "fas fa-laptop-code"
+    },
+    {
+      "id": 2,
+      "title": "Strong Java Backend Skills",
+      "description": "Hands-on experience with Java, Spring Boot, REST APIs and MySQL.",
+      "icon": "fab fa-java"
+    },
+    {
+      "id": 3,
+      "title": "Database Design",
+      "description": "Practical experience designing relational databases using MySQL and PostgreSQL.",
+      "icon": "fas fa-database"
+    }
+  ],
+
+  "badges": [
+    {
+      "name": "Java Developer",
+      "color": "#2563EB"
+    },
+    {
+      "name": "Full Stack Developer",
+      "color": "#7C3AED"
+    },
+    {
+      "name": "Spring Boot",
+      "color": "#16A34A"
+    },
+    {
+      "name": "React.js",
+      "color": "#0891B2"
+    }
+  ],
+
+  "statistics": {
+    "totalCertificates": 1,
+    "professionalCertificates": 1,
+    "completedCourses": 1
+  },
+
+  "chatbotAnswers": {
+    "certifications": [
+      "I have completed a professional Full Stack Web Development certification from Udemy.",
+      "My certification strengthened my practical skills in frontend, backend and database development.",
+      "The certification helped me improve my knowledge of JavaScript, React.js, Node.js and full stack development."
+    ],
+
+    "learning": [
+      "I continuously learn modern software technologies through online courses and practical projects.",
+      "Along with certifications, I improve my skills by building real-world applications."
+    ]
+  },
+
+  "futureLearning": [
+    "Spring Security",
+    "Docker",
+    "AWS",
+    "Microservices",
+    "Kubernetes",
+    "Redis",
+    "System Design",
+    "CI/CD",
+    "Azure",
+    "MongoDB"
+  ]
+}

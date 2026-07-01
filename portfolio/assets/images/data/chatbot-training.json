@@ -1,0 +1,384 @@
+{
+  "version": "2.0",
+
+  "bot": {
+    "name": "Portfolio AI",
+    "author": "Kaushlendra Kumar",
+    "version": "2.0",
+    "language": "en",
+    "memory": true,
+    "antiRepeat": true,
+    "maxHistory": 20
+  },
+
+  "greetings": [
+    {
+      "keywords": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening"
+      ],
+      "responses": [
+        "Hello! I'm Kaushlendra's AI Portfolio Assistant. Ask me anything about his skills, projects, education or experience.",
+        "Hi! Welcome to Kaushlendra Kumar's portfolio. I'm here to answer recruiter and technical questions.",
+        "Welcome! I can help you explore Kaushlendra's professional profile."
+      ]
+    }
+  ],
+
+  "about": [
+    {
+      "keywords": [
+        "who are you",
+        "introduce yourself",
+        "tell me about yourself",
+        "about"
+      ],
+      "responses": [
+        "Kaushlendra Kumar is a Java Full Stack Developer and final-year Computer Science Engineering student specializing in Java, Spring Boot, React.js, MySQL and REST APIs.",
+        "I'm representing Kaushlendra Kumar's portfolio. He is passionate about building scalable software solutions using Java Full Stack technologies.",
+        "Kaushlendra is preparing for Software Engineer, Java Developer and Backend Developer roles while continuously improving his Full Stack development skills."
+      ]
+    }
+  ],
+
+  "skills": [
+    {
+      "keywords": [
+        "skills",
+        "technical skills",
+        "technologies",
+        "tech stack",
+        "programming languages",
+        "what do you know"
+      ],
+      "responses": [
+        "Kaushlendra's primary technologies include Java, Spring Boot, React.js, JavaScript, SQL, MySQL, PostgreSQL, HTML5 and CSS3.",
+        "His strongest technical skills are Java Backend Development, REST API Development, Full Stack Web Development and Database Design.",
+        "He also has solid knowledge of Object-Oriented Programming, Data Structures, Algorithms, Software Engineering and MVC Architecture."
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "keywords": [
+        "education",
+        "college",
+        "university",
+        "degree",
+        "cgpa"
+      ],
+      "responses": [
+        "Kaushlendra is pursuing a Bachelor of Technology in Computer Science Engineering at IKG Punjab Technical University through Amritsar Group of Colleges.",
+        "He is currently a final-year B.Tech CSE student with strong interest in Software Engineering and Backend Development.",
+        "Along with academics, he has developed multiple real-world projects using modern web technologies."
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "keywords": [
+        "projects",
+        "portfolio",
+        "applications",
+        "software"
+      ],
+      "responses": [
+        "Kaushlendra has developed four major projects including Library Management System, Student Management System, Weather Application and To-Do List Application.",
+        "His strongest project is the Library Management System developed using Java, Spring Boot, React.js and MySQL.",
+        "His projects demonstrate Full Stack Development, REST APIs, Authentication, Database Design and responsive UI development."
+      ]
+    }
+  ],
+
+  "libraryManagement": [
+    {
+      "keywords": [
+        "library",
+        "library management",
+        "best project"
+      ],
+      "responses": [
+        "The Library Management System is a full-stack application built using Java, Spring Boot, React.js and MySQL.",
+        "It includes authentication, authorization, CRUD operations, MVC architecture and responsive frontend development.",
+        "This project demonstrates Kaushlendra's backend, frontend and database development skills."
+      ]
+    }
+  ],
+
+  "studentManagement": [
+    {
+      "keywords": [
+        "student",
+        "student management"
+      ],
+      "responses": [
+        "The Student Management System is built using Node.js, JavaScript and MySQL.",
+        "It supports role-based authentication, student record management and secure database operations.",
+        "This project strengthened Kaushlendra's backend development and authentication knowledge."
+      ]
+    }
+  ],
+
+  "weatherApp": [
+    {
+      "keywords": [
+        "weather",
+        "weather app"
+      ],
+      "responses": [
+        "The Weather Application consumes REST APIs to display real-time weather information.",
+        "It demonstrates JavaScript API integration, JSON processing and responsive frontend development."
+      ]
+    }
+  ],
+
+  "todo": [
+    {
+      "keywords": [
+        "todo",
+        "task",
+        "to do"
+      ],
+      "responses": [
+        "The To-Do List Application allows users to add, update and delete daily tasks using JavaScript.",
+        "It focuses on DOM manipulation, responsive UI and productivity."
+      ]
+    }
+  ],
+"experience": [
+  {
+    "keywords": [
+      "experience",
+      "work experience",
+      "professional experience",
+      "internship",
+      "career"
+    ],
+    "responses": [
+      "Kaushlendra is currently a final-year Computer Science Engineering student. Although he does not yet have formal industry experience, he has built multiple real-world full stack applications using Java, Spring Boot, React.js, Node.js and MySQL.",
+      "His practical experience comes from developing complete software projects that involve frontend, backend, authentication, REST APIs and database integration.",
+      "He continuously improves his skills by building projects and learning modern software development technologies."
+    ]
+  }
+],
+
+"certifications": [
+  {
+    "keywords": [
+      "certificate",
+      "certification",
+      "course",
+      "udemy"
+    ],
+    "responses": [
+      "Kaushlendra has completed a Full Stack Web Development certification from Udemy.",
+      "His certification strengthened his understanding of frontend development, backend development, databases and REST APIs.",
+      "Along with certifications, he focuses on learning by building practical software projects."
+    ]
+  }
+],
+
+"strengths": [
+  {
+    "keywords": [
+      "strength",
+      "strengths",
+      "best quality",
+      "advantage"
+    ],
+    "responses": [
+      "Kaushlendra's strengths include Java programming, backend development, problem solving and full stack web development.",
+      "He has a strong understanding of Object-Oriented Programming, REST APIs, Spring Boot and relational databases.",
+      "He learns new technologies quickly and enjoys building scalable software solutions."
+    ]
+  }
+],
+
+"weaknesses": [
+  {
+    "keywords": [
+      "weakness",
+      "weaknesses",
+      "improve"
+    ],
+    "responses": [
+      "Kaushlendra is continuously improving his knowledge of cloud computing, microservices and system design.",
+      "He believes continuous learning is essential and regularly works on new technologies through projects and online courses."
+    ]
+  }
+],
+
+"whyHire": [
+  {
+    "keywords": [
+      "why hire",
+      "hire you",
+      "why should we hire",
+      "why should company hire"
+    ],
+    "responses": [
+      "Kaushlendra combines strong Java fundamentals with practical Full Stack Development experience. He has built multiple real-world applications using Spring Boot, React.js, Node.js and MySQL.",
+      "He possesses strong problem-solving skills, understands software engineering principles and is eager to contribute while continuously learning.",
+      "His project experience demonstrates his ability to design, develop and deploy scalable software solutions."
+    ]
+  }
+],
+
+"careerGoals": [
+  {
+    "keywords": [
+      "career goal",
+      "future",
+      "future plan",
+      "goal"
+    ],
+    "responses": [
+      "Kaushlendra aims to become a Software Engineer specializing in Java backend and enterprise application development.",
+      "His long-term goal is to work on scalable software systems while continuously improving his expertise in cloud technologies and system design."
+    ]
+  }
+],
+
+"java": [
+  {
+    "keywords": [
+      "java",
+      "java developer",
+      "java skills"
+    ],
+    "responses": [
+      "Java is Kaushlendra's strongest programming language. He has used it extensively in Spring Boot applications and follows Object-Oriented Programming principles.",
+      "His Java knowledge includes OOP, Collections, Exception Handling, REST APIs and backend application development."
+    ]
+  }
+],
+
+"springBoot": [
+  {
+    "keywords": [
+      "spring",
+      "spring boot"
+    ],
+    "responses": [
+      "Kaushlendra uses Spring Boot to build REST APIs, connect databases and develop scalable backend applications.",
+      "His Library Management System demonstrates practical experience with Spring Boot, MVC architecture and MySQL integration."
+    ]
+  }
+],
+
+"react": [
+  {
+    "keywords": [
+      "react",
+      "reactjs",
+      "frontend"
+    ],
+    "responses": [
+      "Kaushlendra uses React.js to develop responsive and interactive frontend interfaces.",
+      "React.js was used in his Library Management System to create a modern user interface."
+    ]
+  }
+],
+
+"database": [
+  {
+    "keywords": [
+      "database",
+      "mysql",
+      "postgresql",
+      "sql",
+      "dbms"
+    ],
+    "responses": [
+      "Kaushlendra has practical experience with MySQL and PostgreSQL for relational database management.",
+      "He has designed relational database schemas and integrated them with backend applications using Spring Boot and Node.js.",
+      "His projects involve CRUD operations, SQL queries and efficient database management."
+    ]
+  }
+],
+
+"oop": [
+  {
+    "keywords": [
+      "oop",
+      "object oriented programming"
+    ],
+    "responses": [
+      "Object-Oriented Programming is one of Kaushlendra's strongest concepts. He applies encapsulation, inheritance, polymorphism and abstraction while developing Java applications."
+    ]
+  }
+],
+
+"dsa": [
+  {
+    "keywords": [
+      "dsa",
+      "data structures",
+      "algorithms"
+    ],
+    "responses": [
+      "Kaushlendra has a strong understanding of Data Structures and Algorithms which helps him write efficient and optimized solutions.",
+      "His academic coursework includes Data Structures & Algorithms and Software Engineering."
+    ]
+  }
+],
+
+"contact": [
+  {
+    "keywords": [
+      "contact",
+      "email",
+      "phone",
+      "reach"
+    ],
+    "responses": [
+      "You can contact Kaushlendra through email at kaushlendrasingh851133@gmail.com or via LinkedIn from the Contact section of this portfolio.",
+      "Please visit the Contact section to get in touch regarding internships or full-time opportunities."
+    ]
+  }
+],
+
+"resume": [
+  {
+    "keywords": [
+      "resume",
+      "cv",
+      "download resume"
+    ],
+    "responses": [
+      "You can download Kaushlendra's latest resume from the Resume section of this portfolio.",
+      "Click the Resume button in the navigation bar to view or download the latest CV."
+    ]
+  }
+],
+
+"availability": [
+  {
+    "keywords": [
+      "available",
+      "job",
+      "internship",
+      "full time"
+    ],
+    "responses": [
+      "Kaushlendra is currently available for internships, full-time opportunities, remote, hybrid and onsite roles.",
+      "He is actively seeking Software Engineer, Java Developer, Backend Developer and Full Stack Developer opportunities."
+    ]
+  }
+],
+
+"fallback": [
+  {
+    "responses": [
+      "I couldn't find that information in Kaushlendra's portfolio. Please ask about skills, projects, education, certifications or experience.",
+      "That topic isn't currently part of the portfolio knowledge base. Try asking about projects, technologies or career goals.",
+      "I'm trained only on Kaushlendra's portfolio and resume, so I can answer questions related to his professional profile."
+    ]
+  }
+]
+}
